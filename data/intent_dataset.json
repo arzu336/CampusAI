@@ -1,0 +1,29 @@
+[
+  {"question": "Ders kaydı ne zaman yapılır?", "intent": "ders_kayit"},
+  {"question": "Kayıt yenileme nasıl yapılır?", "intent": "ders_kayit"},
+  {"question": "Danışman onayı gerekli mi?", "intent": "ders_kayit"},
+
+  {"question": "Final sınavına girmezsem ne olur?", "intent": "sinav"},
+  {"question": "Bütünleme sınavına kimler girebilir?", "intent": "sinav"},
+  {"question": "Ara sınav notu nasıl değerlendirilir?", "intent": "sinav"},
+
+  {"question": "Devamsızlıktan kalırsam ne olur?", "intent": "devam"},
+  {"question": "Derse devam zorunlu mu?", "intent": "devam"},
+  {"question": "Kaç saat devamsızlık hakkı var?", "intent": "devam"},
+
+  {"question": "Staj yapmak zorunlu mu?", "intent": "staj"},
+  {"question": "Staj kaç gün sürer?", "intent": "staj"},
+  {"question": "Staj belgeleri nelerdir?", "intent": "staj"},
+
+  {"question": "Yatay geçiş başvurusu nasıl yapılır?", "intent": "yatay_gecis"},
+  {"question": "Çift anadal şartları nelerdir?", "intent": "yatay_gecis"},
+  {"question": "Yandal başvurusu ne zaman yapılır?", "intent": "yatay_gecis"},
+
+  {"question": "Mezun olmak için kaç kredi gerekir?", "intent": "mezuniyet"},
+  {"question": "Genel not ortalaması kaç olmalı?", "intent": "mezuniyet"},
+  {"question": "Mezuniyet koşulları nelerdir?", "intent": "mezuniyet"},
+
+  {"question": "Öğrenci belgesi nasıl alınır?", "intent": "belge_islemleri"},
+  {"question": "Transkript nereden alınır?", "intent": "belge_islemleri"},
+  {"question": "Kayıt dondurma işlemi nasıl yapılır?", "intent": "belge_islemleri"}
+]

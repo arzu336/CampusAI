@@ -1,0 +1,326 @@
+[
+  {
+    "doc_id": "chunk_001",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE1- (1) BuYönetmeliğin amacı,SüleymanDemirel Üniversitesine bağlı fakülte, devlet konservatuvarı,yüksekokul ve meslekyüksekokullarında önlisansve lisansdüzeyindeki kayıt işlemleri ile yürütülen eğitim-öğretim ve sınavlara ilişkin esasları düzenlemektir. Kapsam"
+  },
+  {
+    "doc_id": "chunk_002",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE2- (1) BuYönetmelik,SüleymanDemirel Üniversitesinde yürütülen önlisansve lisans programlarında kayıt, eğitim-öğretim faaliyetleri ve sınavlara ilişkin hükümleri kapsar. Dayanak"
+  },
+  {
+    "doc_id": "chunk_003",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE3- (1) BuYönetmelik, 4/11/1981 tarihli ve 2547sayılı Yükseköğretim Kanununun14 üncüve 44üncümaddelerine dayanılarakhazırlanmıştır. Tanımlar"
+  },
+  {
+    "doc_id": "chunk_004",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE4- (1) BuYönetmelikte geçen; a) Akademikdanışman: Öğrencilere,eğitim, öğrenim ve benzeri konularda yardımcı olmaküzere kayıtlı bulundukları birim, bölüm, ana bilim, ana sanat,bilim dalı veya programınönerisi ile ilgili yönetim kurulu tarafındangörevlendirilen öğretim elemanını, b) AKTS: Avrupa Kredi Transfer Sistemini, c) Ders: Teorik, uygulamalı veya hem teorik hem uygulamalı olarakyürütülen dersleri, ç) Dönem: İki yarıyıl esaslı yürütülen diploma programlarında güz veya bahar yarıyıllarını, yıl esaslı yürütülen diploma programlarında bir akademikyılı, d) DNO: Öğrencininkayıtlı olduğu döneminağırlıklı not ortalamasını, e) GNO: Genel not ortalamasını, f) İlgili birim: Üniversiteye bağlı fakülte, yüksekokul veya meslekyüksekokullarını, g) İlgili kurul: Üniversiteye bağlı fakültelerde fakülte kurulunu, yüksekokullarda yüksekokul kurulunu, devlet konservatuvarında konservatuvar kurulunuveya meslekyüksekokullarında meslek yüksekokulukurulunu, ğ) İlgili yönetim kurulu: Üniversiteye bağlı fakülte, yüksekokul, konservatuvar veya meslek yüksekokuluyönetim kurullarını, h) OBS: Öğrenci bilgi sistemini, ı) Öğrenme yönetim sistemi: Öğretim faaliyetlerinin bilgi ve iletişim teknolojilerine dayalı olarak planlandığı ve yürütüldüğü, öğrenci ile öğretim elemanı ve öğrencilerin kendi aralarında karşılıklı etkileşimine dayalı olarakderslerinbizzat öğretim elemanı tarafındanaynı mekânda bulunma zorunluluğu olmaksızıneşzamanlı veya eşzamansız biçimde verildiği öğretimin tüm bileşenleri ile yürütülmesini sağlayansistemi, i) ÖSYM: Ölçme,Seçme ve Yerleştirme Merkezi Başkanlığını, j) PD: Program dışı dersleri, k) Rektör: SüleymanDemirel Üniversitesi Rektörünü, l) Rektörlük: SüleymanDemirel Üniversitesi Rektörlüğünü, m) Senato: SüleymanDemirel Üniversitesi Senatosunu, n) Staj: Programa özgüolarakbelirlenmişteorik ve uygulamalı dersler dışında,öğrencilerin öğretim programlarıyla kazandırılması öngörülen mesleki bilgi, beceri,tutum ve davranışlarını geliştirmeleri, sektörütanımaları, işhayatına uyum sağlamaları,tecrübe edinmeleri ve gerçeküretim ve hizmet ortamında yetişmeleri amacıyla işletmelerde yapılanmesleki çalışmayı, o) Üniversite: SüleymanDemirel Üniversitesini, ö) Yazılı sınav: Yazılı olarakuygulananaçıkuçluveya seçmeli yanıt gerektirensorulardanoluşan ölçme ve değerlendirme yöntemini, p) YÖK: Yükseköğretim Kurulunu, ifade eder. İKİNCİ BÖLÜM Öğrenci Kayıt ve Kabul İşlemleri Öğrenci kontenjanları"
+  },
+  {
+    "doc_id": "chunk_005",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE5- (1) Önlisansve lisansprogramlarına ilişkin kontenjanlar ile girişkoşulları, ilgili kurulun görüşüalınarakSenatonunönerisi üzerine YÖKtarafındanbelirlenir. İlk kayıt"
+  },
+  {
+    "doc_id": "chunk_006",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE6- (1) Üniversiteye bağlı birimlere kayıt için aşağıdaki koşullar aranır: a) Türkiye’de bir lise veya Milli Eğitim Bakanlığı tarafındanlise dengi olarakkabul edilenyurt içi veya yurt dışındaki bir okuldan mezunolduğunu gösterenbelgeye sahipolmak. b) ÖSYMtarafındanyapılanmerkezî sınavlar sonucunda,ilgili eğitim-öğretim yılında Üniversitenin birimlerine kayıt hakkı kazanmışolmak. c) Önkayıt ve yeteneksınavı ile öğrenci alınacakbirimlerde, ilgili kurulun önerisi üzerine ilgili mevzuat hükümleri uyarınca Senatonunbelirlediği geçerli puanve koşullara sahipolmak. ç) Açıköğretim fakülteleri hariç başka bir yükseköğretim kurumununörgünaynı düzey programında kayıtlı olmamak. (2) Yabancı uyruklu öğrenciler ile ortaöğretiminin tamamını yurt dışında tamamlayanöğrencilerin, kesinkayıt işlemlerini yapabilmesi için YÖKve Senatotarafındanbelirlenen esaslarda yer alan koşulları taşıması ve başka bir yükseköğretim kurumununörgünaynı düzeyprogramında kayıtlı olmaması gerekir. (3) Üniversiteye kayıt hakkı kazananadaylar ilan edilentarihlerde e-Devlet kapısı üzerindenveya Üniversiteye şahsenbaşvurarakkayıtlarını yaparlar.E-Devlet kapısı üzerindenkayıtlarını ilan edilen tarihlerde yapamayanadaylar,şahsenkayıt tarihleri içerisinde kanuni temsilcileri, noter veya yurt dışı temsilcilikler yoluyla tayin ettikleri vekil aracılığıyla kayıtlarını yaptırabilirler. Posta ile yapılan başvurular kabul edilmez. (4) Kayıt işlemlerini e-Devlet üzerindengerçekleştirenadaylardan,gerekli olanhaller dışında,belge istenmez.Üniversiteye şahsenbaşvuruile kayıt yaptıracakadaylardanise kayıt işlemleri için istenen belgelerin aslı veya yetkili makamlar tarafındanonaylanmışörnekleri kabul edilir. (5) Yurt dışı öğrenci kabul kontenjanları kapsamında yerleşenadaylar kayıt esnasında istenen belgelerin aslını ve onaylı çevirilerini ilgili birime teslim ederler. (6) Üniversiteninbaşka bir yükseköğretim kurumuyla uluslararası ortak yürüttüğü programlara kayıt yaptıracakadaylarınkayıt işlemleri, 6/10/2016 tarihli ve 29849sayılı Resmî Gazete’de yayımlanan Yükseköğretim Kurumlarının Yurt Dışı Yükseköğretim Kurumlarıyla OrtakEğitim-Öğretim Programlarına Dair Yönetmelikile diğer mevzuat hükümleri ve Senatokararları uyarınca yapılır. (7) Eksikbelge ile kayıt yapılamaz.Kayıt işlemlerini süresi içinde tamamlamayanadaylar, Üniversite öğrencisi olma hakkındanvazgeçmişsayılır ve herhangi bir hakiddia edemezler. (8) Gerçeğe aykırı, yanıltıcı beyanveya belgelerle Üniversiteye kayıt hakkı kazanmışolanların belirlenmesi durumunda kayıtları yapılmaz. Kayıt yenileme"
+  },
+  {
+    "doc_id": "chunk_007",
+    "section": "Belge İşlemleri",
+    "intent": "belge_islemleri",
+    "text": "MADDE7- (1) Öğrenciler,Senatotarafındankabul edilen akademiktakvimde belirtilen kayıt yenileme tarihlerinde elektronik ortamda dersseçimini yaparakkayıt yenilemekzorundadır. (2) Kayıt yenilenmeyendönem öğrenim süresine dâhil edilir. (3) Katkı payı veya öğrenim ücretini yatırmışolsa bile kaydını yenilemeyenöğrencilere odönem içinde öğrenci belgesi verilmez ve buöğrenciler öğrencilik haklarındanyararlanamazlar. (4) 2547sayılı Kanunda belirtilen süreler içinde öğrenimini tamamlayamayanöğrenciler her dönem başında ilgili mevzuat ile öngörülen tutarı ödeyerekgirecekleri eksınavlar için kayıtlarını yenilerler. Budurumdaki öğrencilerin dersve sınavlara katılma ile staj hariç,öğrencilere tanınan diğer haklardanyararlandırılmaksızınöğrencilik statüleri devam eder.Sınırsız sınavhakkı bulunan öğrenciler öğrencilik haklarındanyararlanamazlar. (5) Öğrenciler kayıt yenileme sırasında 26 ncı maddedeki esaslara göre almakistedikleri dersleri seçerler. (6) Zamanında kayıt yenileyemeyenöğrenciler,mazeret gerekçelerini ifade edendilekçe ve belgelerle akademiktakvimde belirtilen süreler içinde bağlı bulunduğu birime başvururlar. Mazeretleri ilgili yönetim kurulu tarafındankabul edilen öğrenciler derskaydını yapabilirler. (7) Azami öğrenim süresini dolduran öğrenciler,aldıkları dersler için ilgili mevzuat hükümlerine göre belirlenen katkı payı veya öğrenim ücretini ödemeksuretiyle kayıtlarını yenilemişolurlar. Bu öğrenciler alacakları derslerinkaydını kendileri yapmakla yükümlüdür. (8) Tekderssınavındanbaşarısız olanöğrenciler kayıt yenileme işlemlerini, işplanında belirtilen süreler içinde katkı payı veya öğrenim ücretini yatırmakve OBS üzerindendersseçimi yapmak suretiyle gerçekleştirirler. Dersekleme-bırakma"
+  },
+  {
+    "doc_id": "chunk_008",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE8- (1) Öğrenci,akademiktakvimde belirtilen ekleme-bırakma tarihlerinde, almakzorunda olduğu dersler hariç olmaküzere OBS üzerindenyeni dersler ekleyebilir veya aldığı dersleri bırakabilir. (2) Seçmeli dersler için dersbırakma işlemi dersekleme-bırakma tarihlerinde OBS üzerinden yapılamaz.Seçmeli derslerinbırakılması veya değiştirilmesi işlemleri dersekleme-bırakma tarihlerinin bitimine müteakipüç işgünüiçinde öğrencinin bölümüne dilekçe ile başvurması üzerine ilgili birim yönetim kurulu onayı ile öğrenci işleri birimi tarafındanyapılır. (3) Dersekleme-bırakma tarihlerinden sonra OBS üzerindendersekleme-bırakma işlemi yapılamaz. Öğrenci kimlik kartı"
+  },
+  {
+    "doc_id": "chunk_009",
+    "section": "Ders Kaydı",
+    "intent": "ders_kayit",
+    "text": "MADDE9- (1) Üniversiteye ilk kayıt işlemlerini tamamlayanöğrencilere,Üniversite tarafından fiziki ve dijital öğrenci kimlik kartı düzenlenir. (2) Kimlik kartının kaybedilmesi durumunda,öğrencinin Üniversiteninbelirlediği usulde başvurusu üzerine yeni bir kimlik kartı verilir. Akademik danışmanlık"
+  },
+  {
+    "doc_id": "chunk_010",
+    "section": "Ders Kaydı",
+    "intent": "ders_kayit",
+    "text": "MADDE10- (1) Üniversiteye kayıt yaptıran her öğrenci için ilgili birim tarafındanÜniversite tarafındançıkarılan ilgili yönerge uyarınca akademikdanışmanatanır. ÜÇÜNCÜBÖLÜM Eğitim-Öğretime İlişkin Esaslar Eğitim-öğretim türleri"
+  },
+  {
+    "doc_id": "chunk_011",
+    "section": "Staj",
+    "intent": "staj",
+    "text": "MADDE11- (1) Birimlerin ilgili kurullarının kararı ve Senatonunonayı ile YÖK’ünbelirlediği esaslar çerçevesinde örgün,ikili, yaygın,açıkve uzaktaneğitim ile öğretim yapılabilir. (2) Eğitim-öğretimin kapsamı,ilgili akademikbirimin özelliğine göre teorik dersler,uygulamalı dersler, laboratuvar çalışması,işyeri eğitimi, bitirme ödevi,bitirme projesi,ödevçalışması,staj, seminer,pratik çalışma,atölye,klinik uygulamalar ve benzeri eğitim-öğretim faaliyetlerinden oluşur. (3) Eğitim-öğretim programlarının özelliği gereği kredili sisteminuygulanma şekli ile ders planlarında işyeri eğitimi, staj,bitirme projesi ve benzeri faaliyetlerin yapılışşekli Üniversite tarafındançıkarılan ilgili yönerge ile düzenlenir. Eğitim-öğretim dili"
+  },
+  {
+    "doc_id": "chunk_012",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE12- (1) Üniversitede öğretim dili Türkçedir.Ancakilgili birim kurulunun önerisi,Senato kararı ve YÖKonayı ile programlarda tamamenveya kısmenyabancı dille eğitim-öğretim yapılabilir. Eğitim-öğretim dönemleri ve akademik takvim"
+  },
+  {
+    "doc_id": "chunk_013",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE13- (1) Eğitim-öğretim dönem esasına göre düzenlenir. (2) Eğitim-öğretim süresi bir yılda güz ve bahar olmaküzere iki yarıyıldan oluşur. (3) Bir yarıyıl yetmişişgününden,bir akademikyıl yüz kırk işgünündenaz olamaz. (4) Resmî tatil günleri ile dönem sonuve bütünleme sınavları busürenindışındadır. (5) Üniversiteninbir sonraki eğitim-öğretim yılına ait akademiktakvim eğitim-öğretim başlamadan önce temmuz ayının sonuna kadar ilân edilir. (6) Gerekli görülen hallerde,ilgili yönetim kurulu kararı ile hafta sonları dersveya sınavyapılabilir. (7) Akademikbirimlerin ilgili kurullarının önerisi ve Senatokararıyla gerektiğinde yaz okulu açılabilir. Yaz okulunun işleyişve uygulama esasları, 6/6/2010 tarihli ve 27603sayılı Resmî Gazete’de yayımlananSüleymanDemirel Üniversitesi Yaz Dönemi Eğitim ve Öğretim Yönetmeliğine göre yürütülür. Öğrenim ve azami eğitim-öğretim süreleri"
+  },
+  {
+    "doc_id": "chunk_014",
+    "section": "Ders Kaydı",
+    "intent": "ders_kayit",
+    "text": "MADDE14- (1) Birimlerin azami eğitim-öğretim süreleri şuşekildedir: a) İki yıllık önlisansprogramları için dört yıl. b) Dört yıllık lisansprogramları için yedi yıl. c) Beşyıllık olanlisansprogramları için sekiz yıl. ç) Altı yıllık lisansprogramlarında dokuz yıl. d) Bir yıllık yabancı dil programında zorunlu hazırlık öğrenim süresi iki yıl. e) İsteğe bağlı hazırlık programının öğrenim süresi bir yıl. (2) Hazırlık programlarında geçirilen süreler program süresine ve azami eğitim-öğretim süresine dâhil değildir. (3) Kayıt dondurulan dönemler program süresine ve azami öğrenim süresine dâhil değildir. (4) Üniversitedensüreli uzaklaştırma cezası alanöğrencilerin busüreleri program süresine ve azami öğrenim süresine dâhildir. (5) Öğrencilerinkayıt yenilememe nedeni ile kayıtsız olarakgeçirdiği tüm dönemler program süresine ve azami öğrenim süresine dâhildir. (6) Değişim programları kapsamında yurt içi veya yurt dışı yükseköğretim kurumlarında geçirilen dönemler program süresine ve azami öğrenim süresine dâhildir. (7) Azami süreler içinde katkı payı veya öğrenim ücretinin ödenmemesi ile kayıt yenilenmemesi nedeniyle öğrencilerin ilişikleri kesilmez.AncakSenatokararı ve YÖKonayı ile dört yıl üst üste katkı payı veya öğrenim ücretinin ödenmemesi ile kayıt yenilenmemesi nedeniyle öğrencilerin Üniversite ile ilişikleri kesilebilir. Yabancı dil hazırlık sınıfı"
+  },
+  {
+    "doc_id": "chunk_015",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE15- (1) Yabancı dil öğretimi, 1/12/2016 tarihli ve 29905sayılı Resmî Gazete’de yayımlananSüleymanDemirel Üniversitesi Yabancı Diller YüksekokuluYabancı Dil Hazırlık Eğitim-Öğretim Yönetmeliğine göre yürütülür. (2) Zorunlu veya isteğe bağlı yabancı dil hazırlık sınıfı bulunanprogramlarda öğrencilerin önlisans, lisansprogramına başlayabilmeleri için SüleymanDemirel Üniversitesi Yabancı Diller Yüksekokulu Yabancı Dil Hazırlık Eğitim-Öğretim Yönetmeliğinde belirtilen şartları yerine getirmeleri gerekir. Eğitim-öğretim programlarının düzenlenmesi"
+  },
+  {
+    "doc_id": "chunk_016",
+    "section": "Mezuniyet",
+    "intent": "mezuniyet",
+    "text": "MADDE16- (1) Birimlerde zorunlu ve seçmeli dersler teorik, uygulamalı veya hem teorik hem uygulamalı olarakyapılır. (2) Derslerinkodu,adı, içeriği, türü, derssaati,AKTS kredi değeri,önkoşulları ve öğretim programları ilgili kurullar tarafındanbelirlenir ve Senatotarafındankarara bağlanır. (3) Öğretim programlarında yer alacakteorik, uygulamalı veya hem teorik hem uygulamalı derslerin dönemlere göre dağılımı, içerik ve AKTS kredilerinde yapılacakdeğişiklikler ilgili kurulların önerisi üzerine Senatoonayı ile kesinleşir. (4) Bir eğitim-öğretim programında teorik, uygulamalı veya hem teorik hem uygulamalı derslerin toplamı bir yarıyılda enaz 30,bir yılda enaz 60AKTS kredisi olacakşekilde ilgili kurullar tarafındanbelirlenir ve Senatotarafındankarara bağlanır. (5) İki yıl süreli önlisansprogramları enaz 120AKTS kredisi,dört yıl süreli lisansprogramları en az 240AKTS kredisi,beşyıl süreli lisansprogramları enaz 300AKTS kredisi,altı yıl süreli lisans programları ise enaz 360AKTS kredisi olarakplanlanır. Bir dersinAKTS kredisinin nasıl hesaplanacağına ilişkin esaslar Senatotarafındanbelirlenir. (6) Dersler içinde; seminer,uygulama,klinik uygulama,klinik çalışması,atölye çalışması, laboratuvar çalışması ve inceleme,araştırma gezisi,ödev,bireysel çalışma,mesleksel beceri uygulamaları,probleme dayalı öğretim, kanıta dayalı uygulamalar,iletişim becerileri,hasta başı vizitleri, sınava hazırlanma,alançalışması,kütüphane çalışmaları,mezuniyet tezi, proje ve benzeri diğer etkinlikler yer alabilir. (7) Senato,birden fazla örgüneğitim programında yer alanderslerinuzaktanöğretim yolu ile yürütülmesine ilgili kurulların önerisi ile karar verebilir. (8) Haftalık dersprogramları,engeç kayıt yenileme tarihlerinden bir hafta önce birimler tarafından ilan edilir. Yan dal programı"
+  },
+  {
+    "doc_id": "chunk_017",
+    "section": "Yatay Geçiş",
+    "intent": "yatay_gecis",
+    "text": "MADDE17- (1) Yandal programları, 24/4/2010 tarihli ve 27561sayılı Resmî Gazete’de yayımlananYükseköğretim Kurumlarında ÖnLisansve LisansDüzeyindeki Programlar Arasında Geçiş,Çift Anadal, YanDal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelikhükümlerine göre birim kurulunun önerisi üzerine Senatonunonayı ile düzenlenir. (2) Herhangi bir önlisansveya lisansprogramına kayıtlı olanöğrenci,gerekli koşulları karşılamak kaydı ile mevcut lisansprogramına ekolarakbir yandal programına kayıt yaptırabilir. (3) Yandal programını tamamlayanlara yandal sertifikası verilir. (4) Yandal sertifikası diploma yerine geçmez. (5) Yandal programı,ilgili mevzuat hükümlerine ve Üniversite tarafındançıkarılan ilgili yönergeye göre yürütülür. Çift ana dal programı"
+  },
+  {
+    "doc_id": "chunk_018",
+    "section": "Mezuniyet",
+    "intent": "mezuniyet",
+    "text": "MADDE18- (1) Yükseköğretim Kurumlarında ÖnLisansve LisansDüzeyindeki Programlar Arasında Geçiş,Çift Anadal, YanDal ile Kurumlar Arası Kredi Transferi Yapılması Esaslarına İlişkin Yönetmelikhükümlerine göre ilgili kurulun önerisi ve Senatonunonayı ile çift ana dal programı açılabilir. (2) Birinci fıkrada anılanYönetmelikile Senatotarafındanbelirlenen esaslarda yer alanbaşarı şartı ve diğer koşulları sağlayanöğrenciler,iki ayrı diploma programındaneşzamanlı olarakders alabilirler. İkinci ana dal için arananmezuniyet şartlarını sağlayanöğrenciye buYönetmelik hükümlerine göre lisansdiploması verilir. (3) Çift ana dal programı ilgili mevzuat hükümlerine ve Üniversite tarafındançıkarılan ilgili yönergeye göre yürütülür. Ulusal ve uluslararası öğrenci değişim programları"
+  },
+  {
+    "doc_id": "chunk_019",
+    "section": "Belge İşlemleri",
+    "intent": "belge_islemleri",
+    "text": "MADDE19- (1) Üniversite ile yurt içi ve yurt dışı bir kurum arasında yapılananlaşma uyarınca öğrenci değişim programları uygulanabilir. Buprogramlar çerçevesinde öğrenciler enfazla iki yarıyıl ilgili kurumlara gönderilebilirler. (2) Değişim programı kapsamında alınandersler,ilgili kurulların kararı ile öğrenci transkriptine işlenir. (3) Değişim programı kapsamında gelenöğrencilere diploma veya ünvan verilmez.Öğrenciye aldığı dersler veya notlarını gösterenbelge verilir. (4) Öğrencinindeğişim programına katılarak aldığı derslerinAKTS kredisi toplamı, kayıtlı olduğu programıntoplam AKTS kredisinin üçte birinden fazla olamaz. Yataygeçiş"
+  },
+  {
+    "doc_id": "chunk_020",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE20- (1) Yataygeçişler,ilgili mevzuat hükümleri ve Senatotarafındanbelirlenen esaslar çerçevesinde ilgili yönetim kurulu kararı ile yapılır. (2) Kurumlar arası yataygeçişler,lisansprogramları için sadece güz yarıyılında, önlisans programları için güz ve bahar yarıyıllarında gerçekleştirilir. (3) Kurum içi yataygeçişler güz yarıyılında gerçekleştirilir. Dersmuafiyeti"
+  },
+  {
+    "doc_id": "chunk_021",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE21- (1) Muafiyet ve intibak işlemleri ilgili mevzuat hükümleri ve Üniversite tarafından çıkarılan ilgili yönerge hükümlerine göre yürütülür. (2) Önlisansprogramlarında alınandersler karşılığında, kayıt olunanlisansprogramının sadece birinci ve ikinci sınıf müfredatında yer alandersler için muafiyet başvurusuyapılabilir. Önceki öğrenimlerin tanınması"
+  },
+  {
+    "doc_id": "chunk_022",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE22- (1) Öğrencilerinönceki öğrenimlerinin tanınması işlemleri Senatotarafından belirlenen usul ve esaslar doğrultusunda yürütülür. DÖRDÜNCÜBÖLÜM Dersler Derslere ilişkin genel esaslar"
+  },
+  {
+    "doc_id": "chunk_023",
+    "section": "Mezuniyet",
+    "intent": "mezuniyet",
+    "text": "MADDE23- (1) Dersler,zorunlu ve seçmeli dersler olmaküzere iki gruba ayrılır: a) Zorunlu dersler öğrencinin kaydolduğuprogramda almakla yükümlü olduğu derslerdir. b) Seçmeli dersler,zorunlu dersler dışında,öğrenciye önerilen dersler içindenöğrencinin seçerek alabileceği derslerdir.Budersler,her bölümün öğretim planında yer alması şartıyla tek tek veya belirlenmişdersgrupları halinde açılabilir. c) Program dışı dersler,öğrencinin kayıtlı olduğu lisansya da çift ana dal ya da yandal programlarının müfredatında zorunlu veya seçmeli dersolarakyer almayanancaköğrenci tarafından alınankredili derslerdir. (2) Dersplanlarında yer alanseçmeli derslerinAKTS kredisi toplamı; DişHekimliği Fakültesi, EczacılıkFakültesi,Tıp Fakültesi ve çekirdekeğitim programı belirlenmişprogramlar hariç olmak üzere,mezuniyet için alınması gerekentoplam AKTS kredisinin enaz %25’i olacakşekilde düzenlenir. (3) Her dönem başında yapılacakdersgörevlendirmeleri,bölüm kurulunun görüşüalınarakilgili bölüm başkanınınteklifi ve birim yönetim kurulunun onayı ile karara bağlanır. (4) Öğretim elemanları tarafındanönerilen dersler arasındanilgili kurulların kararı ve Senatonun onayı ile ortak seçmeli dersler havuzuoluşturulabilir. Ortakseçmeli derslerinyürütülmesine ilişkin esaslar Senatotarafındandüzenlenir. (5) İlgili kurulun teklifi ve Senatonunonayı ile derslere önkoşul veya önşart koyulabilir. Önkoşul veya önşart sağlanamazsa önkoşullu dersler alınamaz. (6) Dersizlenceleri,eğitim-öğretim döneminin kayıt yenileme tarihi başlangıcına kadar dersbilgi paketi üzerinden,dersi vereceköğretim elemanı tarafındanilan edilir. Derssüresi ve kredi değerleri"
+  },
+  {
+    "doc_id": "chunk_024",
+    "section": "Mezuniyet",
+    "intent": "mezuniyet",
+    "text": "MADDE24- (1) Önlisansve lisansprogramlarının dersplanlarının AKTS kredileri toplamı yarıyıl için enaz 30AKTS kredisi,yıl için enaz 60AKTS kredisidir. Dersaçmave derslerin şubelere ayrılması"
+  },
+  {
+    "doc_id": "chunk_025",
+    "section": "Ders Kaydı",
+    "intent": "ders_kayit",
+    "text": "MADDE25- (1) Zorunlu derslerinaçılması için asgari öğrenci sayısı şartı aranmaz. (2) Seçmeli derslerinasgari kaç öğrenci ile açılacağı engeç her döneminkayıt yenileme tarihlerine kadar Senatotarafındanbelirlenir. (3) Hangi derslerinuzaktanöğretim yöntemiyle yürütüleceği engeç her döneminkayıt yenileme tarihlerine kadar Senatotarafındanbelirlenir. (4) Derslerinşubelere ayrılması ilgili yönetim kurulu tarafındankarara bağlanır. Dersyükü ve dersalma"
+  },
+  {
+    "doc_id": "chunk_026",
+    "section": "Devam",
+    "intent": "devam",
+    "text": "MADDE26- (1) Bir öğrencinin her dönemde alacağı dersyükü24üncümaddede belirtilen AKTS kredisi kadardır. (2) Öğrenci dersalma işlemlerini OBS üzerindengerçekleştirir. (3) Öğrenciler,kayıtlı oldukları dört yıllık lisansprogramlarındaki dersseçimlerinde ilgili yönetim kurulunca belirlenen esaslara uymakla yükümlüdür.Bukapsamda,öğrenciler birinci sınıf derslerinintümündenbaşarılı olmadanüçüncüsınıf derslerini; ikinci sınıf derslerinintümünden başarılı olmadandördüncüsınıf derslerini alamaz.Bukural, staj hariç,derslerinzorunlu ya da seçmeli olmasına bakılmaksızıntüm dersler için geçerlidir. (4) 21inci ve 22 nci maddelerdeki hükümlerdenyararlanamayanhazırlık ve birinci sınıf öğrencileri üsttendersalamaz. (5) Öğrenciler yarıyıl esasına dayalı öğretim planlarında üçüncüyarıyıldan, yıl esasına dayalı öğretim planlarında ise ikinci yıldan itibaren aşağıdaki esaslara göre AKTS kredisi alabilir: a) GNO’su 1,99ve daha az olan öğrencinin bir yarıyıldaki dersyüküenfazla 30AKTS kredisidir. b) GNO’su 2,00-2,99arasında olanöğrenciler için dersyüküenfazla 40AKTS kredisidir. c) GNO’su 3,00ve üzerinde olan öğrenciler için dersyüküenfazla 50AKTS kredisidir. (6) Yıllık derslerinolduğu programlara kayıtlı öğrenciler için AKTS sınırları beşinci fıkrada belirtilen sınırların iki katı olarakuygulanır. (7) Üçüncüfıkrada belirtilen kural saklı kalmaküzere,dersmuafiyeti uygungörülen öğrenci ilgili dönemde muaf olduğu AKTS kredisi kadar bir üst dönemdendersalabilir. (8) Dersplanlarından kaldırılan derslerdendevam etmediği için başarısız olanlar ile budersleri alamayanöğrencilerin hangi dersleri alacağı bölüm kurulunun görüşüalınarakilgili bölüm başkanlığının teklifi ve birim yönetim kurulunun onayı ile karara bağlanır. (9) Dersekleme-bırakma tarihleri sonrasında kontenjanların dolmaması nedeniyle ilgili yönetim kurulu kararı ile kapatılan dersleri seçenöğrenciler,bölüm başkanınınteklifi üzerine ilgili yönetim kurulu kararı ile diğer seçmeli derslere kayıt edilir. (10) Çift ana dal,yandal ve değişim programı öğrencileri ile üst dönemdendersalabilecekdurumda olanöğrenciler,derslerininhaftalık dersprogramında çakışması durumunda,budersleri varsa diğer şubedenalabilir. Program dışı dersler"
+  },
+  {
+    "doc_id": "chunk_027",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE27- (1) Program dışı derslerde aşağıdaki hususlar uygulanır: a) PD’ler öğrencininilgili dönemdeki dersyüküne dâhildir. b) Bir dönemde enfazla iki adet PDalınabilir. c) PD’lerin statüsüilgili döneme ait kayıt süreci bittikten sonra değiştirilemez. ç) PD’ler not ortalaması hesaplamalarına dâhil edilmez. d) PD’ler ve harf notları transkriptte gösterilir. e) PD’ler,öğrencinin budersi aldığı dönemde kayıtlı olduğu program ya da programların müfredatında yer alandersler yerine saydırılamaz. Derstekrarı"
+  },
+  {
+    "doc_id": "chunk_028",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE28- (1) Öğrenci,alt dönemdenalması gerektiği halde alamadığı,devamsız kaldığı veya başarısız olduğu dersleri öncelikle almakla yükümlüdür. (2) Öğrenciler, GNO’larını yükseltmekiçin daha önce aldıkları ve başardıkları dersleri yeniden alabilir. (3) Tekrarlanandersler için önceki dönemde devam şartı yerine getirilmişse,buderslere devam zorunlu değildir. Buderslerdenuygulaması olanlarda,uygulama ile ilgili devam zorunluluğu ilgili yönetim kurulunca belirlenir. (4) Bir seçmeli derstenbaşarısız olanöğrenci,aynı dersi tekrar alabileceği gibi dersinait olduğu dönemde yer alanfarklı bir seçmeli dersi de alabilir. Farklı bir seçmeli dersinalınması durumunda, yeni dersinvarsa aynı seçmeli dersgrubundanolması gerekir. (5) Daha önce açılmışolanancakilgili dönemde açılmayanbir seçmeli derse kayıtlı, devam şartını sağlamışancakbaşarısız durumda öğrenciler varsa,buöğrenciler için ilgili dönemde sadece ölçme değerlendirme yöntemleri uygulanır. (6) Öğrencinineğitim-öğretim süresi boyunca aldığı tüm dersler transkriptinde yer alır. (7) Mezundurumuna gelmişöğrenci GNO’sunu yükseltmekamacıyla kaydını yenileyerekders tekrarı yapabilir. Budurumdaki öğrenciler tekderssınavsonuçlarınınilânını takip edenbir hafta içerisinde bölüm başkanlığına dilekçe ile başvuruyapmalıdır. (8) Derslerintekrarı halinde GNO’nun hesaplanmasında,alınanensonnot dikkate alınır. (9) DişHekimliği Fakültesi,Sağlık Bilimleri Fakültesi ve Tıp Fakültesi hariç olmaküzere ders tekrarı işlemleri Senatotarafındanbelirlenen esaslara göre düzenlenir. BEŞİNCİ BÖLÜM Sınavlar,Ölçme ve Değerlendirmelere İlişkin Genel Esaslar Ölçme değerlendirmelere ilişkin genel esaslar"
+  },
+  {
+    "doc_id": "chunk_029",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE29- (1) Bir dersindeğerlendirme yöntemleri aşağıdaki esaslara göre belirlenir: a) Değerlendirme; dönem içi çalışmaları,dönem sonusınavı ve bütünleme sınavındanoluşur. b) Sınavlar; muafiyet sınavı,dönem içi çalışmalar,mazeret hakkı,dönem sonusınavı,bütünleme sınavı,tekderssınavı ve azami öğrenim süresi sonundaki eksınavlardır. c) Dönem içi çalışmalarınındersbaşarı notuna katkısı enaz %20,ençok%50; dönem sonu sınavının katkısı ise enaz %50,ençok%80arasında belirlenir. Dönem içi çalışmaları ile dönem sonusınavının katkı oranları toplamı %100olmakzorundadır. ç) Dersbaşarı notu, dönem içi çalışmaları ile dönem sonusınavı veya bütünleme sınavının ağırlıklı ortalaması ile hesaplanır. d) Değerlendirme yöntemleri, katkı oranları ve başarı ölçütleri, kayıt yenilemelerinbaşlangıç tarihinden önce öğrencilere dersbilgi paketi üzerindenilan edilir. e) 2547sayılı Kanunun5inci maddesininbirinci fıkrasının (ı) bendi kapsamında okutulan derslerde dönem içi çalışmalarınınve dönem sonusınavının yazılı sınavolarakyapılması zorunludur. f) Değerlendirilme amacıyla kullanılacak olanöğrenme yönetim sistemi engeç ilgili eğitim-öğretim yılının kayıt yenileme başlangıç tarihinden önce Senatokararı ile belirlenir. Ölçme değerlendirme yöntemlerinin uygulanması"
+  },
+  {
+    "doc_id": "chunk_030",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE30- (1) DişHekimliği Fakültesi, Sağlık Bilimleri Fakültesi ve Tıp Fakültesi hariç olmak üzere,dönem içi çalışması olarakyazılı sınavdışında yöntemlerin tercih edilmesi halinde dönem içi çalışmalarına ilişkin değerlendirme yöntemleri ve tarihleri dersinöğretim elemanı tarafındanengeç kayıt yenilemelerinbaşlangıç tarihine kadar OBS’ye işlenerekilan edilir. Dönem içi çalışmalar en geç dönem sonusınavlarının başlangıç tarihinden onbeşgünöncesine kadar tamamlanır.Dönem içi çalışmalarına ilişkin değerlendirme notları dersdönemi sonuna kadar öğrenci bilgi sistemi üzerinden ilan edilir. (2) Dönem içi çalışması olarakkullanılacakyazılı sınavlarınve dönem sonuyazılı ve uygulamalı sınavlarıntarihleri, akademiktakvime uygunolaraksınavlardanenaz iki hafta öncesinde bölümler tarafından OBS’ye işlenerekilan edilir. (3) 2547sayılı Kanunun5inci maddesininbirinci fıkrasının (ı) bendi kapsamında okutulan dersler hariç olmaküzere,aynı eğitim-öğretim döneminde bir sınıf için bir takvim gününde enfazla üç dersinyazılı sınavı yapılabilir. (4) Zorunlu hallerde,ölçme ve değerlendirme işlemlerinin dersgörevlendirmesi yapılan öğretim elemanı haricindeki öğretim elemanları tarafındanyapılmasına ilgili yönetim kurulu karar verir. (5) Dönem sonuve bütünleme sınavlarının süreleri,otuz dakikadanaz olmamaküzere her dönem başında birim yönetim kurulu kararı ile belirlenir. Öğrenciler,sınavı tamamlasalar dahi ilk onbeş dakika sınavsalonunuterk edemezler.Sınava geç kalanöğrenciler,sınavınilk ondakikası içerisinde sınava katılabilirler. İlk ondakikadansonra gelenöğrenciler ise sınava alınmazlar. (6) Öğrencilerinsınavlarda uyması gerekendiğer kurallar ilgili yönetim kurulu tarafından belirlenerekilan edilir. (7) Sınavların kurallara uygunyürütülmesindenilgili öğretim elemanı ve sınavgörevlileri sorumludur. (8) Sınav kurallarına ve sınavgörevlilerinin uyarılarına uymayan,sınavdüzenini bozan,kopya çekenveya kopya çekilmesine yardım edenler ile sınavkâğıtlarının incelenmesindenkopya çektiği ya da kopya çekilmesine yardım ettiği tespit edilenöğrenciler osınavlardansıfır almışsayılır.Aynı zamanda buöğrenciler hakkında,2547sayılı Kanunun54üncümaddesi uyarınca disiplin işlemi uygulanır. (9) Bir dönemde sadece odöneme ait derslerinölçme değerlendirme yöntemleri uygulanır. (10) Resmî tatiller dışındaki günlerde sınavyapılabilir. (11) Her türlü sınavevrakı,ilgili birimlerin arşivinde ilgili mevzuat uyarınca belirlenen dosya planında belirtilen sürelere uygunolaraksaklanır. Muafiyet sınavı"
+  },
+  {
+    "doc_id": "chunk_031",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE31- (1) Muafiyet sınavlarına ilişkin esaslar Üniversite tarafındançıkarılan yönerge hükümlerine göre yürütülür. Dönem içi çalışmalar"
+  },
+  {
+    "doc_id": "chunk_032",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE32- (1) Dönem içi çalışmaları,dönem sonusınavına kadar olansüreçte öğrenci başarısını değerlendirmekamacıyla yapılançalışmalardır.Dönem içi çalışmaları için kullanılacakölçme değerlendirme yöntemleri yazılı sınav,ödev,proje, seminer,sunum,kısa sınav,uygulama,klinik gözlem, laboratuvar uygulamaları ve benzerlerindenoluşur. Mazeret hakkı"
+  },
+  {
+    "doc_id": "chunk_033",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE33- (1) İlgili yönetim kurulu kararı ile dönem içi çalışmaları sürecinde mazereti haklı ve geçerli bulunanöğrenciye mazeret hakkı verilir. Buhakkın 30uncumaddeninbirinci fıkrasında yer alansüre içinde kullanılması zorunludur. (2) Mazeret olarakdeğerlendirilen haller şuşekildedir: a) Tam teşekküllübir sağlıkkurumutarafındandüzenlenensağlıkraporuile belgelenensağlık sorunu. b) Ülkemizi,Üniversiteyi veya kayıtlı olunanbirimi temsil etmeküzere Rektörlük veya ilgili yönetim kurulu kararı ile görevlendirilme. c) Yakalama,gözaltı, tutuklama ve yükseköğretim kurumundanihracı gerektirmeyenmahkûmiyet gibi haller. ç) Belgelendirmekkaydıyla ev,işveya trafik kazasına uğrama. d) Birinci ve ikinci derecedenyakının vefatı veya ağır sağlıksorunu. e) Çift ana dal,yandal ve değişim programı öğrencilerinin dönem içi değerlendirme yöntemlerinin çakışması. (3) Öğrenci,mazeretininsona ermesini takip edenilk beşişgünüiçinde belgeleriyle birlikte ilgili birime müracaat etmekle yükümlüdür. (4) İlgili yönetim kurulunca kabul edilendönem içi çalışmalarınınmazereti,öğretim elemanının belirlediği yöntem,yer,tarih ve saat esasalınarakdönem sonusınavları başlamadanyapılır. (5) İlan edilenmazeret değerlendirmesi tarihinde mazereti olduğunu beyanedenöğrenciye başka bir mazeret hakkı verilmez. (6) Mazeretli olduğu süre içinde yapılansınavlara giren öğrencinin sınavları geçersiz sayılır. (7) DişHekimliği Fakültesi,Sağlık Bilimleri Fakültesi ve Tıp Fakültesi hariç olmaküzere, öğrencinin mazeret hakkı Senatotarafındanbelirlenen esaslara göre düzenlenir. Dönem sonu sınavı"
+  },
+  {
+    "doc_id": "chunk_034",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE34- (1) Dönem sonusınavı,öğrencinin kaydolduğu dersinait olduğu dönem sonunda gireceği yazılı sınavdır.Ancakilgili kurulun teklifi üzerine Senatonunonayı ile dönem sonu sınavının yöntemi değiştirilebilir. (2) Bir dersindönem sonusınavına girebilmek için oderse kayıtlı olmakve gerekli devam şartlarını sağlamışolmakgerekir. (3) Bir dersinteorik ve uygulamalı kısımlarının sınavları tekbir sınavhalinde yapılabileceği gibi, ilgili kurul kararı ile ayrı sınavlar halinde de yapılabilir. Budurumda dersinbaşarı notu, her iki sınav birlikte göz önünde bulundurularak ölçme değerlendirme esaslarına göre yapılır. Bütünleme sınavı"
+  },
+  {
+    "doc_id": "chunk_035",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE35- (1) Bütünleme sınavı,dönem sonusınavına katılma koşullarının tamamını sağlamış olmalarına rağmendönem sonusınavına katılmayanveya katıldıkları halde başarısız olanöğrenciler için dönem sonusınavı yerine yapılansınavdır. (2) Öğrenciler,yarıyıl/yıl sonu sınavında koşullu geçtikleri (DD,DC) veya başarılı oldukları derslerin(CCve üstü),bütünleme sınavına katılabilirler. Bütünleme sınavına girmekisteyen öğrencinin DişHekimliği Fakültesi ve Tıp Fakültesi hariç olmaküzere OBS üzerindenbütünleme sınavına kayıt yaptırması zorunludur. (3) Bütünleme sınavında alınanbaşarı notu geçerlidir ve önceki başarı notunun yerine geçer. (4) Geçer not aldığı halde OBS üzerindenbütünleme sınavına girme talebinde bulunanöğrencinin mazereti nedeniyle bütünleme sınavına girememesi ve bumazeretini belgelendirmesi durumunda ilgili yönetim kurulu kararı ile bir önceki harf notu geçerli olur. Tek derssınavı"
+  },
+  {
+    "doc_id": "chunk_036",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE36- (1) Enaz 2.00 GNO’ya sahipolanve staj hariç enfazla bir derstenFF veya FDile başarısız olanöğrencilere,mezuniyeti için sadece bir defaya mahsusolmaküzere,DişHekimliği Fakültesi ve Tıp Fakültesi staj dersleri de dâhil olmaküzere başarısız olduğu dersiçin tekderssınav hakkı verilir. (2) Tekderssınavları,bütünleme sınavlarının bitiştarihinden itibaren onbeşgüniçinde ilgili yönetim kurulunun belirleyeceği bir tarihte yapılır. (3) Yaz dönemi sonunda yapılacaktekderssınavı ise işplanında belirtilen süreler içinde ilgili yönetim kurulu kararıyla yapılır. Azami öğrenim süresi sonundaki ek sınavlar"
+  },
+  {
+    "doc_id": "chunk_037",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE37- (1) Azami öğrenim süresi sonunda mezuniyet koşullarını sağlayamayanöğrencilere ilgili mevzuat hükümleri çerçevesinde eksınavhakkı tanınır. (2) Öğrencilere daha önce alıp başarısız oldukları bütün dersler için işplanında ilan edilentarihlerde iki eksınavhakkı verilir. (3) Eksınavhakkı, dönem sonuve bütünleme sınavdönemlerini izleyen,eğitim-öğretim dönemi başlamadanbirinci eksınavve ikinci eksınavşeklinde tüm dersler için kullandırılır. Sınavda alınan not tekbaşına değerlendirilir ve harf notuna çevrilir. Dönem içinde alınannotlar hesaba katılmaz. (4) Eksınavları almadankayıtlı olduğu programdanhiç almadığı, alamadığı ya da alıp da devam şartını sağlayamadığı dersler dâhil başarısız derssayısını toplamda beşderse kadar düşürenlere dört dönem eksüre verilir. Eksüre verilen öğrenciler busüre içinde derslerinaçıldığı dönemdeki sınavlara girerler.Eksüre hakkı kazananöğrenciler,öğrenci katkı payı veya öğrenim ücreti yükümlülüklerini yerine getirerekilgili döneme kayıtlarını yaptırmakzorundadır. ALTINCI BÖLÜM Değerlendirme Devam durumu"
+  },
+  {
+    "doc_id": "chunk_038",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE38- (1) Öğrenciler,teorik derslerinenaz %70'ine,varsa dersinuygulama ve laboratuvarının enaz %80'ine devam etmekzorundadır. (2) Devamsızlıksebebiyle derstenbaşarısız olan öğrenci aynı dersi tekrar aldığında budersin devamını sağlamakla yükümlüdür. (3) Devlet Konservatuvarı,DişHekimliği Fakültesi ve Tıp Fakültesi hariç olmaküzere,derse devam koşulunuyerine getirdiği halde derstenbaşarısız olanöğrenciler ile geçme notunu yükseltmek amacıyla aynı dersleri tekrar almakisteyenöğrenciler dersindevamındanmuaftır. (4) Üniversiteninilgili birimlerince görevlendirilen öğrencilerin görevli oldukları tarihlerdeki derslerinde devam zorunluluğu aranmaz.Öğrenciningörevlendirilme tarihleri öğrenci işleri birimi tarafından OBS’ye işlenir. Değerlendirme esasları"
+  },
+  {
+    "doc_id": "chunk_039",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE39- (1) Öğrencilere aldıkları derslerde gösterdikleri başarı için bir harf notu şeklinde ders başarı notu verilir. (2) Öğrencinindersbaşarı notunun belirlenmesi için, dönem içi çalışmaları ve dönem sonusınavının katkıları dikkate alınarakham notu hesaplanır. (3) Öğrencinindersbaşarı notu Senatotarafındanbelirlenen esaslara göre hesaplanır. (4) Öğrencininbütünleme sınavındanaldığı mutlak not yarıyıl/yıl sonu sınavı notu yerine geçer. Bütünleme sınavı yapılandersiçin harf notunun hesaplanması Senatotarafındanbelirlenen esaslara göre yapılır. (5) Bir dersindönem sonuveya bütünleme sınavına girmeyenya da girdiği halde sınavdan50 puanınaltında not alanöğrenciler başarısız kabul edilir. (6) Zorunlu staj bulunanbirimlerde stajın uygulanması ve değerlendirilmesi,ilgili kurullarca belirlenen esaslara göre yapılır. (7) Not yükseltmekamacıyla tekrarlananderste alınan sonnot geçerlidir. (8) DişHekimliği Fakültesi,Sağlık Bilimleri Fakültesi, Tıp Fakültesi ile hazırlık sınıflarında değerlendirme işlemleri Senatotarafındanbelirlenen esaslara göre düzenlenir. Değerlendirme sonuçlarının ilanı, itirazlar ve düzeltme"
+  },
+  {
+    "doc_id": "chunk_040",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE40- (1) Bir dersindeğerlendirme sonuçları,belirlenen süreler içinde sorumluöğretim elemanı tarafından OBS’ye girilir. (2) Öğrenciler dersindeğerlendirme sonucuna olanitirazlarını, ilgili dönem içi çalışmalarının, dönem sonuve bütünleme sınavsonucununilan edildiği tarihten itibaren üç işgünüiçinde bölüm veya program başkanlığına yazılı olarakiletir. Dersinsorumluöğretim elemanı konununkendisine bildirilmesinden itibaren engeç üç işgünüiçinde değerlendirme yaparakgerekçeli kararı ilgili birime yazılı olarakbildirir. Not değişikliği ancakbirim yönetim kurulunun kararı ile gerçekleştirilir ve öğrenciye duyurulur. Dersbaşarı notu ve katsayıları"
+  },
+  {
+    "doc_id": "chunk_041",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE41- (1) Dersbaşarı notu olarakkullanılacakolanharfler AA,BA,BB,CB,CC,DC,DD, FDve FF’dir. Bunların yanı sıra G,Kve NAharfleri de dersbaşarı notu olarakkullanılır. a) Harf notları için kullanılacakkatsayılar aşağıdaki şekildedir: DersBaşarı Notu Katsayı AA 4.00 BA 3.50 BB 3.00 CB 2.50 CC 2.00 DC 1.50 DD 1.00 FD 0.50 FF 0.00 b) AA,BA,BB,CB,CCve Ggeçer notlardır. Bunotlardan birini almışolanöğrenci başarılı sayılır. c) DCve DDnotları, koşullu geçer notlardır. Bunotlardan birini almışolanöğrenci,genel not ortalamasınınenaz 2.00olması halinde oderstenbaşarılı sayılır. ç) K,FDve FF notları, geçmez notlardır. d) NAnotu, derse devam yükümlülüklerini yerine getirmeyenöğrencilere verilir ve not ortalaması hesabında (FF) notu gibi işlem görür. e) Stajı başarı ile tamamlayanöğrencilere G(geçer),başarısız olanöğrencilere K(geçmez) harf notu verilir. Not ortalamaları"
+  },
+  {
+    "doc_id": "chunk_042",
+    "section": "Mezuniyet",
+    "intent": "mezuniyet",
+    "text": "MADDE42- (1) Öğrencilerinbaşarı durumları, DNOve GNOifadeleri ile belirlenir. (2) GNOöğrencinin her derstenalmışolduğu başarı notunun, dersinAKTS kredileri ile çarpımlarının toplamı ile elde edilensayının,derslerinAKTS kredilerinin değerlerinin toplamına bölünmesi ile hesaplanır.Mezuniyet derecesi,öğrencinin tamamladığı öğretim programındaki genel not ortalaması esasalınarakbelirlenir. (3) GNOhesaplanmasında bölme işlemi virgülden sonra iki basamakyürütülür. ÖğrencininGve K notu aldığı dersler GNOhesaplamasında dikkate alınmaz. YEDİNCİ BÖLÜM Kayıt Dondurma,Kayıt Silme ve Sildirme, Mezuniyet,Diploma ve Diploma Ekleri ve Başarı Belgeleri Kayıt dondurma"
+  },
+  {
+    "doc_id": "chunk_043",
+    "section": "Belge İşlemleri",
+    "intent": "belge_islemleri",
+    "text": "MADDE43- (1) Öğrenciler,ilgili yönetim kurulunun uygungöreceği haklı ve geçerli nedenlerle yarıyıl esasına dayalı öğretim planlarında bir defada enaz bir, ençokiki yarıyıl; yıl esasına dayalı öğretim planlarında ise bir defada bir yıl kayıt dondurma talebinde bulunabilir. (2) Öğrenciler öğrenimleri süresince ençokiki yıl veya dört yarıyıl kayıt dondurabilirler. Ancak öğrencinin rahatsızlığının ve tedavi sürecinindevam etmesi durumuile hükümlü öğrenciler için ilgili yönetim kurulu azami öğrenim süresindensayılmadandört yarıyıldan fazla kayıt dondurulabilmesine karar verebilir. (3) Kayıt donduranöğrenci eğitimine devam edemez,öğrenci kimliği verilmez,verilmişse geri alınır ve izinli olduğu dönemdeki sınavlara giremez. (4) Kayıt dondurulan süre toplam öğrenim süresine dâhil değildir. (5) Azami öğrenim süresi sonunda olanöğrenciler,kayıt dondurma talebinde bulunamazlar. (6) Eksikbelge nedeniyle kayıtları geçici olarakyapılanöğrenciler,kesinkayıt işlemi yapılana kadar geçensüre içinde kayıt dondurma talebinde bulunamazlar. (7) Ağır hastalık,kaza,doğal afetler gibi belgelendirilebilen olağanüstüdurumlar dışında kayıt dondurma başvurusudöneminilk iki haftası içinde yapılır. (8) Yedinci fıkrada yer alanolağanüstüdurumlar sebebi ile kayıt dondurma talebinin olması durumunda öğrencinin, mazeretininsona ermesini takip edenilk beşişgünüiçinde belgeleriyle birlikte ilgili birime müracaat etmesi gerekir. İlişik kesme,kayıt silme ve sildirme"
+  },
+  {
+    "doc_id": "chunk_044",
+    "section": "Mezuniyet",
+    "intent": "mezuniyet",
+    "text": "MADDE44- (1) İlişik kesme işlemleri ilgili yönetim kurulu kararıyla yapılır. (2) Kendi isteği ile kaydını sildirmek isteyenöğrencinin, Üniversiteninkullandığı sistemde yer alan ilişik kesme formunudoldurması durumunda Üniversite ile ilişiği kesilir. (3) Gerçeğe aykırı, yanıltıcı beyanveya belgelerle kayıt yaptıran veya eksikbelgeleri olduğu halde bubelgeleri zamanında teslim etmeyenöğrencilerin bulundukları döneme bakılmaksızınkayıtları iptal edilerekÜniversite ile ilişikleri kesilir. (4) Çift ana dal veya yandal programında öğrenci ikenana dal programındanmezuniyet haricinde ilişiği kesilenveya yataygeçişyapanöğrencinin çift ana dal veya yandal programındankaydı silinir. (5) Azami öğrenim süresi sonunda yapılaneksınavlarda; mezuniyet için kalanbaşarısız derssayısı altı veya daha fazla olanlar ile sınırsız eksüre hakkı tanınanlardan,üst üste veya aralıklı olarak toplam üç eğitim-öğretim yılı kayıt yaptırmayanlarınkayıtları silinir. (6) Üniversitedenilişiği kesilen,kaydı silinen veya mezunolanöğrencilere,ilgili dönemde yatırdıkları katkı payları veya öğrenim ücretleri iade edilmez. Mezuniyet"
+  },
+  {
+    "doc_id": "chunk_045",
+    "section": "Mezuniyet",
+    "intent": "mezuniyet",
+    "text": "MADDE45- (1) Gerekli koşulları ve kayıtlı bulunduğu program için ilgili kurullarca belirlenen yükümlülükleri yerine getirerekenaz 2,00GNOsağlayanve ilgili program için belirlenen toplam AKTS kredisini tamamlayanöğrenciler mezuniyete hakkazanırlar. (2) GNOaynı zamanda mezuniyet not ortalamasıdır. Diploma"
+  },
+  {
+    "doc_id": "chunk_046",
+    "section": "Mezuniyet",
+    "intent": "mezuniyet",
+    "text": "MADDE46- (1) Öğrencininmezuniyeti,ilgili yönetim kurulu kararı ile tespit edilir ve kendisine 2547sayılı Kanunda öngörülen diploma verilir. Diplomalar,Senatotarafındanbelirlenen esaslara göre düzenlenir. (2) Öğrencininmezuniyetine yönelik alınan ilgili yönetim kurulu kararı tarihi mezuniyet tarihidir. (3) Lisansöğrenimine devam edenbir öğrenciye,ilk dört döneminbütün derslerindenbaşarılı olması ve ilk dört dönemin GNO’sunun enaz 2.00olması şartlarını birlikte sağlaması şartıyla, talepte bulunması halinde Üniversite ile ilişiği kesilerekönlisansdiploması verilir. (4) Gerçeğe aykırı, yanıltıcı beyanveya belgelerle alındığı tespit edilen diplomalar ve diğer belgeler ilgili yönetim kurulları tarafındaniptal edilir. Diploma ekleri"
+  },
+  {
+    "doc_id": "chunk_047",
+    "section": "Belge İşlemleri",
+    "intent": "belge_islemleri",
+    "text": "MADDE47- (1) Kayıtlı oldukları programları başarıyla tamamlayarakdiploma almaya hakkazanan öğrencilere diploma ile birlikte diploma eki verilir. (2) Diploma ekleri, diploma yerine kullanılamaz. (3) Diploma eki,Öğrenci İşleri Daire Başkanı tarafındanıslakveya elektronik imza ile imzalanır. Başarı belgeleri"
+  },
+  {
+    "doc_id": "chunk_048",
+    "section": "Mezuniyet",
+    "intent": "mezuniyet",
+    "text": "MADDE48- (1) Normal öğrenim süresi sonunda mezunolanöğrencilerden,GNO3,00-3,49olan öğrencilere başarı belgesi; 3,50-4,00arasında olanöğrencilere ise üstünbaşarı belgesi düzenlenir. SEKİZİNCİ BÖLÜM Çeşitli ve Son Hükümler Tebligat ve adresbildirme"
+  },
+  {
+    "doc_id": "chunk_049",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE49- (1) Her türlü tebligat, öğrencinin Üniversiteye kayıt sırasında bildirdiği ya da daha sonra OBS’de güncellediği posta adresine taahhütlü olarakyapılmakveya Üniversite tarafından verilen resmî kullanıcı adına tanımlanmışe-posta adresine gönderilmekveya ilgili birimde ilan edilmeksuretiyle yapılır. (2) Öğrenci,Üniversite tarafındanverilen kurumsal e-posta adresini aktif durumda tutmak, e- postalarını takip etmek,Üniversiteye kayıt sırasında bildirdiği adresi değiştirdiği takdirde yeni adresini OBS üzerindengüncellemekzorundadır. Yönetmelikte hüküm bulunmayan haller"
+  },
+  {
+    "doc_id": "chunk_050",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE50- (1) BuYönetmelikte hüküm bulunmayanhallerde 2547sayılı Kanun,ilgili diğer mevzuat hükümleri ile YÖKkararları uygulanır. Yürürlükten kaldırılan yönetmelik"
+  },
+  {
+    "doc_id": "chunk_051",
+    "section": "Sınavlar",
+    "intent": "sinav",
+    "text": "MADDE51- (1) 31/5/2012 tarihli ve 28309sayılı Resmî Gazete’de yayımlananSüleymanDemirel Üniversitesi Önlisans ve LisansEğitim-Öğretim ve Sınav Yönetmeliği yürürlükten kaldırılmıştır. Geçişhükümleri GEÇİCİ"
+  },
+  {
+    "doc_id": "chunk_052",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE1- (1) 2026-2027eğitim-öğretim yılından önce Üniversiteye kayıtlı olan öğrencilerin başarı durumu,kayıt oldukları tarihteki mevzuat hükümlerine göre belirlenir. Yürürlük"
+  },
+  {
+    "doc_id": "chunk_053",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE52- (1) BuYönetmelik2026-2027eğitim-öğretim yılı başında yürürlüğe girer. Yürütme"
+  },
+  {
+    "doc_id": "chunk_054",
+    "section": "Genel",
+    "intent": "genel",
+    "text": "MADDE53- (1) BuYönetmelikhükümlerini SüleymanDemirel Üniversitesi Rektörüyürütür."
+  }
+]
